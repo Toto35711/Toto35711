@@ -6,4 +6,3 @@
 - Fun fact: I can solve a 6x6 Sudoku puzzle on an old Nokia phone in less than 21 seconds (navigating the cells with the keypad takes most of the time)
 
 Find more about me on [my personal website](https://tototrapsilo.id)
-![fintech_cat](https://www.tototrapsilo.id/fintech.svg)
