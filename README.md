@@ -1,8 +1,8 @@
 ### Halo 👋
- I am a software engineer currently engineering at a payment gateway company.
+ I am a software engineer currently working at a payment gateway company.
 
 - I've worked on and shipped production systems handling billions of IDR in transactions
 - How to reach me: tototrapsilo@wonderbyte.co
 - Fun fact: I can solve a 6x6 Sudoku puzzle on an old Nokia phone in less than 21 seconds (navigating the cells with the keypad takes most of the time)
 
-Find more about me on [my personal website](https://tototrapsilo.id)
+Find out more about me on [my personal website](https://tototrapsilo.id)
